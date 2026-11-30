@@ -16,4 +16,4 @@ k_vol 3.8, anchor offset -79, TP +248, SL 145 (positive, exit when gain <= -SL),
 
 ## Grade
 
-Grade-local result: TBD (filled in after grading).
+Grade-local result: net PnL +$7.924992, 4 trades, win rate 100%, max drawdown 0.52%, 0 rejected, fees $0.447261. Guardrails met. Grade rev1 and re-grade identical.
